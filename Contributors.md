@@ -1,4 +1,4 @@
-#
+-[Yashi Yadav](https://github.com/Yashi-7)#
 - [Deepika T](https://github.com/thotaDeepika)
 - [Anuj Kumar](https://github.com/Anujpandey12345) 🐧 Follow me For project's and Open Source Contribution.
 - [Amit Kumar Patra](https://github.com/amitkumarpatra99)
@@ -16,7 +16,6 @@
 - [Adarsh Jayfale](https://github.com/Adj1122)
 [Andres Fdez] (https://github.com/amfv-GR/first-contributions)
 [Pratham Chavhan](https://github.com/prathamchavhan)
-- [Anas Nasr](https://github.com/AnasNasr-afk) 🚀🚀🚀🚀
 - [Shalini Sharma](https://github.com/shalini0002)
 -[priya raj](https://github.com/pri-laxmi)
 -[Ayush Gohil](https://github.com/ayushgohil)
